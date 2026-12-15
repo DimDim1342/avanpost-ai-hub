@@ -523,4 +523,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onDestroy() {
-     
+        webViews.forEach { it?.destroy() }
+        super.onDestroy()
+    }
+}
